@@ -2,20 +2,19 @@
 
 > A lightweight utility-first CSS framework — your own mini Tailwind, using the `r-*` prefix.
 
-[![npm version](https://img.shields.io/badge/npm-v1.0.4-f5c542?style=flat-square)](https://www.npmjs.com/package/rochakcss)
+[![npm version](https://img.shields.io/badge/npm-v1.0.5-f5c542?style=flat-square)](https://www.npmjs.com/package/rochakcss)
 [![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 [![zero dependencies](https://img.shields.io/badge/dependencies-0-green?style=flat-square)]()
 [![size](https://img.shields.io/badge/size-~10kb-orange?style=flat-square)]()
 
-No build step. No config file. No dependencies. Just add one script tag and start styling with `r-*` classes.
+rochakcss aims to make utility-first styling easy to add to any HTML page. Add one script tag and start styling with `r-*` classes, with zero dependencies and no build step or configuration.
 
 ---
 
 ## Links
 
 - 📦 **npm** → [npmjs.com/package/rochakcss](https://www.npmjs.com/package/rochakcss)
-- 📚 **Documentation** → [rochakcss.rochaktiwari.online](https://rochakcss.rochaktiwari.online)
-- 🌐 **Website** → [rochaktiwari.online](https://rochaktiwari.online)
+- 📚 **Documentation** → [css.rochaktiwari.dev](https://css.rochaktiwari.dev/)
 - 🐦 **X (Twitter)** → [@Rochak__tiwari](https://x.com/Rochak__tiwari)
 - 💻 **GitHub** → [github.com/Rochaktiwari](https://github.com/Rochaktiwari)
 
@@ -392,5 +391,5 @@ MIT — free for personal and commercial use.
 
 ---
 
-Made with ⚡ by [Rochak Tiwari](https://rochaktiwari.online)  
+Made with ⚡ by [Rochak Tiwari](https://css.rochaktiwari.dev/)\
 [𝕏 @Rochak__tiwari](https://x.com/Rochak__tiwari) · [GitHub](https://github.com/Rochaktiwari) · [npm](https://www.npmjs.com/package/rochakcss)
