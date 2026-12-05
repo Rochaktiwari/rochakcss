@@ -1,6 +1,7 @@
 {
   "name": "rochakcss",
-  "version": "1.0.4",
+  "version": "1.0.5",
+  "homepage": "https://css.rochaktiwari.dev/",
   "description": "A lightweight utility-first CSS framework — your own mini Tailwind!",
   "main": "dist/rochak.js",
   "scripts": {
